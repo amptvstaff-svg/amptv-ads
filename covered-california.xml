@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="covered-california-001">
+    <InLine>
+      <AdSystem>AMPTV</AdSystem>
+      <AdTitle>Covered California</AdTitle>
+      <!-- Placeholder pixel. -->
+      <Impression><![CDATA[https://amptvstaff-svg.github.io/amptv-ads/pixel.gif]]></Impression>
+      <Creatives>
+        <Creative id="1">
+          <Linear>
+            <!-- CHANGE to the real length of the video (HH:MM:SS) -->
+            <Duration>00:00:30</Duration>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://www.coveredca.com]]></ClickThrough>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080" bitrate="5000">
+                <![CDATA[https://player.vimeo.com/progressive_redirect/playback/954008105/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=5f0a1acb6e544b7da1257d1f3042e983881ffe7d556f262331e74849a2d02504]]>
+              </MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
